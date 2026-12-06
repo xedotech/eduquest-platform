@@ -30,7 +30,7 @@ jobs:
 
       - name: Run backend security test suite
         env:
-          DATABASE_URL: sqlite:///:memory:
+          DATABASE_URL: "sqlite:///:memory:"
           FLASK_ENV: development
         run: pytest backend/tests/test_security.py -v
 
