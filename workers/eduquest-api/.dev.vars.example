@@ -1,0 +1,5 @@
+# Local development secrets for Cloudflare Workers (`wrangler dev`)
+# Copy this file to `.dev.vars` and fill in your real project credentials.
+SUPABASE_URL=https://your-project-ref.supabase.co
+SUPABASE_ANON_KEY=your-supabase-anon-key
+ALLOWED_ORIGIN=http://localhost:5173

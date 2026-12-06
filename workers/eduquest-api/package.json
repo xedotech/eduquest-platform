@@ -1,0 +1,22 @@
+{
+  "name": "eduquest-api",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker for EduQuest API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "esbuild src/index.js --bundle --outfile=dist/index.js --format=esm"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "itty-router": "^2.6.6",
+    "@supabase/supabase-js": "^2.43.4"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0",
+    "esbuild": "^0.21.0"
+  }
+}
